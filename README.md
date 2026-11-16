@@ -3,7 +3,7 @@
 Building tools with Go and Python. Focused on infrastructure, networking, and developer tooling.
 
 <!-- AUTO-GITHUB:START -->
-📦 **30** public repos · 👥 **10** followers · ⭐ **3** total stars
+📦 **30** public repos · 👥 **9** followers · ⭐ **3** total stars
 
 | Project | Description | Lang | ⭐ |
 |:--------|:------------|:----:|--:|
@@ -14,7 +14,7 @@ Building tools with Go and Python. Focused on infrastructure, networking, and de
 | [jincaiw](https://github.com/jincaiw/jincaiw) | Personal profile and GitHub activity | Python | 0 |
 | [cotedit](https://github.com/jincaiw/cotedit) | — | Rust | 0 |
 
-<sub>🕐 Updated 2026-11-09 14:44 · Asia/Shanghai</sub>
+<sub>🕐 Updated 2026-11-16 14:40 · Asia/Shanghai</sub>
 <!-- AUTO-GITHUB:END -->
 
 <details>
