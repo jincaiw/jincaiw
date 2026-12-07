@@ -3,7 +3,7 @@
 Building tools with Go and Python. Focused on infrastructure, networking, and developer tooling.
 
 <!-- AUTO-GITHUB:START -->
-📦 **30** public repos · 👥 **10** followers · ⭐ **3** total stars
+📦 **31** public repos · 👥 **10** followers · ⭐ **3** total stars
 
 | Project | Description | Lang | ⭐ |
 |:--------|:------------|:----:|--:|
@@ -14,7 +14,7 @@ Building tools with Go and Python. Focused on infrastructure, networking, and de
 | [jincaiw](https://github.com/jincaiw/jincaiw) | Personal profile and GitHub activity | Python | 0 |
 | [sftpxy](https://github.com/jincaiw/sftpxy) | SFTPxy managed file transfer platform | Go | 0 |
 
-<sub>🕐 Updated 2026-11-30 16:34 · Asia/Shanghai</sub>
+<sub>🕐 Updated 2026-12-07 16:25 · Asia/Shanghai</sub>
 <!-- AUTO-GITHUB:END -->
 
 <details>
